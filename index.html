@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palletooru Prayanam | Godavari Sankranthi Festival Tour</title>
+  <meta name="description" content="A four-day Godavari Sankranthi village festival journey.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@400;600;700&family=Ramabhadra&family=Yatra+One&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#fff1c9; --surface:#fffbea; --ink:#2b1138; --muted:#6a4a70;
+      --line:rgba(43,17,56,.16); --pink:#c2185b; --gold:#f59e0b;
+      --green:#1e7b4f; --river:#0b7c8c; --red:#d8381f;
+      --tel:"Ramabhadra","Hind Guntur",serif;
+      --display:"Yatra One","Ramabhadra",serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Hind Guntur",system-ui,sans-serif}
+    a{color:inherit}
+    h1,h2,h3,p{margin:0}
+    h2{font-family:var(--display);font-size:clamp(2rem,5vw,3.2rem);line-height:1.1}
+    h3{line-height:1.2}
+    .wrap{max-width:1120px;margin:auto;padding-inline:20px}
+    .eyebrow{color:var(--pink);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--pink);border-radius:999px;padding:.75rem 1.25rem;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;cursor:pointer}
+    .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+
+    .hero{overflow:hidden;background:linear-gradient(150deg,#f6a5c3,#ffc98a 55%,#ffe8a3)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+    .brand{font-family:var(--tel);font-size:1.25rem;text-decoration:none}
+    .navlinks{display:flex;gap:20px}
+    .navlinks a{text-decoration:none;font-weight:600}
+    .hero-copy{position:relative;padding:clamp(36px,7vw,90px) 20px 54px}
+    .hero-copy>*{position:relative;z-index:2}
+    .hero h1{max-width:800px;margin-top:10px;font-family:var(--tel);font-size:clamp(3.2rem,10vw,7rem);line-height:1.05;font-weight:400}
+    .name{font-family:var(--display);font-size:clamp(1.3rem,3vw,2.1rem)}
+    .lead{max-width:650px;margin-top:18px;font-size:1.12rem}
+    .dates{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0;padding:0;list-style:none}
+    .dates li{padding:.35rem .8rem;border-radius:999px;background:var(--surface);font-weight:700}
+    .dates span{font-family:var(--tel);font-size:1.05rem}
+    .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .landscape{height:220px;background:
+      radial-gradient(circle at 50% 38%,#ffc21a 0 50px,transparent 51px),
+      linear-gradient(145deg,transparent 58%,#4fa45b 59% 68%,transparent 69%) 0 100%/100% 80px no-repeat,
+      linear-gradient(160deg,transparent 45%,#1e7b4f 46% 100%) 0 100%/100% 130px no-repeat,
+      linear-gradient(180deg,transparent 58%,#2aa5b3 59% 72%,#1e7b4f 73%);
+      position:relative}
+    .palm{position:absolute;bottom:25px;width:20px;height:105px;background:#6b4423;border-radius:50% 50% 20% 20%}
+    .palm:before{content:"";position:absolute;left:-55px;top:-45px;width:130px;height:90px;border-radius:50%;background:radial-gradient(ellipse at center,var(--green) 0 8%,transparent 9%)}
+    .palm.left{left:6%}.palm.right{right:8%;transform:scale(.8)}
+    .boat{position:absolute;left:55%;bottom:42px;width:90px;height:20px;border-radius:10% 10% 70% 70%;background:var(--red)}
+
+    .marquee{overflow:hidden;padding:.8rem 0;background:var(--pink);color:#fff;font-family:var(--tel);font-size:1.25rem;white-space:nowrap}
+    .marquee span{margin-inline:18px}.marquee span:after{content:" ·";color:#ffd45c}
+
+    section{padding-block:clamp(48px,7vw,88px)}
+    .sec-head{max-width:720px;margin-bottom:34px}
+    .sec-head p:not(.eyebrow){margin-top:12px;color:var(--muted);font-size:1.08rem}
+    .days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    .day{border:1px solid var(--line);border-radius:22px;padding:20px;background:var(--surface)}
+    .day h3{font-family:var(--tel);font-size:2rem;font-weight:400}
+    .day .date{display:inline-block;margin-bottom:12px;border-radius:999px;padding:.2rem .65rem;background:var(--gold);font-size:.8rem;font-weight:700}
+    .day ul{margin:8px 0 0;padding-left:18px}
+    .day li+li{margin-top:5px}
+
+    .band{background:#ffe3a0}
+    .features{display:grid;gap:42px}
+    .feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(20px,5vw,52px)}
+    .feature:nth-child(even) .stage{order:2}
+    .stage{overflow:hidden;aspect-ratio:4/3;border-radius:28px;background:#21160f}
+    .stage img{width:100%;height:100%;object-fit:cover;display:block}
+    .ftext{display:grid;gap:10px}
+    .ftext h3{font-family:var(--tel);font-size:clamp(2.1rem,5vw,3.2rem);font-weight:400}
+    .latin{color:var(--pink);font-family:var(--display);font-size:1.1rem}
+    .where{margin-top:8px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font-size:.92rem}
+    .notice{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--surface);font-size:.92rem}
+
+    .pad-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,50px)}
+    .tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .swatch{width:36px;height:36px;border:3px solid transparent;border-radius:50%;cursor:pointer}
+    .swatch.active{border-color:var(--ink)}
+    .pad{width:100%;max-width:520px;aspect-ratio:1;display:block;border:1px solid var(--line);border-radius:28px;background:#2e1b13;touch-action:none}
+
+    .taste{background:#3a0f4a;color:#ffefd2}
+    .taste .eyebrow{color:var(--gold)}
+    .food{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(255,255,255,.18);border-radius:22px;overflow:hidden}
+    .food article{padding:18px;border-right:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)}
+    .food h3{font-family:var(--tel);color:var(--gold);font-size:1.9rem;font-weight:400}
+    .food p{color:#d9bfe3}
+
+    .plan-layout{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .form{display:grid;gap:14px}
+    label,.legend{font-weight:700}
+    select,textarea{width:100%;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:.75rem;font:400 1rem "Hind Guntur",system-ui,sans-serif}
+    textarea{min-height:240px}
+    .chips{display:flex;flex-wrap:wrap;gap:7px}
+    .chips label{cursor:pointer}
+    .chips input{position:absolute;opacity:0}
+    .chips span{display:block;border:2px solid var(--line);border-radius:999px;padding:.35rem .75rem;background:var(--surface);font-weight:500}
+    .chips input:checked+span{border-color:var(--pink);background:var(--pink);color:#fff}
+    .stepper{display:flex;align-items:center;width:max-content;border:2px solid var(--line);border-radius:999px;background:var(--surface)}
+    .stepper button{width:42px;height:42px;border:0;background:none;color:var(--ink);font-size:1.4rem;cursor:pointer}
+    .stepper output{min-width:40px;text-align:center;font-weight:700}
+    .status{min-height:24px;color:var(--muted)}
+
+    footer{padding:34px 20px;background:#0e0520;color:#ffefd2;text-align:center}
+    footer .tel{font-family:var(--tel);font-size:2rem;color:var(--gold)}
+
+    @media(max-width:900px){.days{grid-template-columns:repeat(2,minmax(0,1fr))}.food{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){
+      .navlinks{display:none}.feature,.feature:nth-child(even){grid-template-columns:1fr}.feature:nth-child(even) .stage{order:0}
+      .pad-layout,.plan-layout{grid-template-columns:1fr}.stage{max-height:none}
+    }
+    @media(max-width:520px){.days,.food{grid-template-columns:1fr}.hero-copy{padding-inline:20px}.landscape{height:170px}.dates li{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#top">పల్లెటూరు ప్రయాణం</a>
+      <div class="navlinks">
+        <a href="#days">Four days</a><a href="#sights">Sights</a><a href="#muggu">Muggu</a><a href="#taste">Taste</a>
+      </div>
+      <a class="btn" href="#plan" style="padding:.5rem .9rem">Plan trip</a>
+    </nav>
+    <div class="wrap hero-copy" id="top">
+      <p class="eyebrow" style="color:var(--ink)">గోదావరి సంక్రాంతి పండుగ యాత్ర · Godavari Sankranthi Festival Tour</p>
+      <h1>పల్లెటూరు ప్రయాణం</h1>
+      <p class="name">Palletooru Prayanam</p>
+      <p class="lead">Four mornings in the villages of the Godavari delta. Bonfires before dawn, rice-flour muggulu at every gate, haridasu songs, decorated bulls and pongali that boils over on cue.</p>
+      <ul class="dates">
+        <li><span>భోగి</span> · Thu 14 Jan</li>
+        <li><span>సంక్రాంతి</span> · Fri 15 Jan</li>
+        <li><span>కనుమ</span> · Sat 16 Jan</li>
+        <li><span>ముక్కనుమ</span> · Sun 17 Jan</li>
+      </ul>
+      <div class="cta"><a class="btn" href="#days">See the four days</a><a class="btn ghost" href="#muggu">Draw a muggu</a></div>
+    </div>
+    <div class="landscape" aria-hidden="true"><span class="palm left"></span><span class="palm right"></span><span class="boat"></span></div>
+  </header>
+
+  <div class="marquee" aria-label="Festival traditions">
+    <span>భోగి మంటలు</span><span>గంగిరెద్దులు</span><span>హరిదాసు</span><span>సంక్రాంతి ముగ్గులు</span><span>కోడి పందాలు</span><span>పొంగలి</span><span>పతంగులు</span><span>కోలాటం</span>
+  </div>
+
+  <main>
+    <section id="days">
+      <div class="wrap">
+        <div class="sec-head"><p class="eyebrow">The journey</p><h2>Four days, one festival, no tourist stage</h2><p>We base ourselves between Rajamahendravaram and Konaseema coconut country so each day starts in a village before the sun is up.</p></div>
+        <div class="days">
+          <article class="day"><h3>భోగి</h3><span class="date">Thu 14 Jan 2027</span><ul><li>Pre-dawn bhogi mantalu</li><li>Regi pallu for children at dusk</li><li>Godavari ghats and Dowleswaram barrage</li></ul></article>
+          <article class="day"><h3>సంక్రాంతి</h3><span class="date">Fri 15 Jan 2027</span><ul><li>Muggulu and gobbemmalu</li><li>Haridasu lane walk</li><li>Pongali cooking and gangireddu visit</li></ul></article>
+          <article class="day"><h3>కనుమ</h3><span class="date">Sat 16 Jan 2027</span><ul><li>Cattle puja and painted garlands</li><li>Prabhala Theertham fair</li><li>Wood-fire village lunch and kite flying</li></ul></article>
+          <article class="day"><h3>ముక్కనుమ</h3><span class="date">Sun 17 Jan 2027</span><ul><li>Pootharekulu workshop at Atreyapuram</li><li>Kakinada kaja tasting</li><li>Riverbank coffee and return journey</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="sights">
+      <div class="wrap">
+        <div class="sec-head"><p class="eyebrow">Sights and sounds</p><h2>What the villages do, as it happens</h2></div>
+        <div class="features">
+          <article class="feature">
+            <div class="stage"><img src="https://image.ntnews.com/wp-content/uploads/2026/01/sankranthi-kodipandalu_V_jpg--442x260-4g.webp" alt="Traditional Sankranthi village rooster festival" loading="lazy"></div>
+            <div class="ftext"><p class="latin">Kodi Pandalu</p><h3>కోడి పందాలు</h3><p>The roosters, feathered ornaments and village stories are part of how Godavari remembers Sankranthi.</p><p class="notice"><b>Please note:</b> live cockfights and betting are illegal and are not part of this tour.</p></div>
+          </article>
+          <article class="feature">
+            <div class="stage"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZl9UviCFyC2E9G5IRPiOjdKHJY4sUMAwyePMVeLToS_dAStv1qAGuHKkp&amp;s=10" alt="Decorated gangireddu bull" loading="lazy"></div>
+            <div class="ftext"><p class="latin">Gangireddulu</p><h3>గంగిరెద్దులు</h3><p>Bulls dressed in silk blankets, brass bells and marigold garlands walk the lanes behind a nadaswaram.</p><p class="where"><b>On the tour:</b> meet a gangireddu family on Sankranti.</p></div>
+          </article>
+          <article class="feature">
+            <div class="stage"><img src="https://i.pinimg.com/1200x/93/2f/aa/932faa5770347fca04493581f6fc595a.jpg" alt="Haridasu singing through a village street" loading="lazy"></div>
+            <div class="ftext"><p class="latin">Haridasu</p><h3>హరిదాసు</h3><p>At dawn the haridasu walks door to door in saffron, clicking cymbals and singing “Harilo Rang Hari”.</p><p class="where"><b>On the tour:</b> wake at 5:30 to walk a lane with him.</p></div>
+          </article>
+          <article class="feature">
+            <div class="stage"><img src="https://www.awazthevoice.in/upload/news/1768369261Bhogi.webp" alt="Bhogi mantalu bonfire" loading="lazy"></div>
+            <div class="ftext"><p class="latin">Bhogi Mantalu</p><h3>భోగి మంటలు</h3><p>Families feed old wood and worn-out things to a bonfire before dawn, then shower children with berries, petals and coins.</p></div>
+          </article>
+          <article class="feature">
+            <div class="stage"><img src="https://www.hinduismtoday.com/wp-content/uploads/2010/04/pongal-hero.jpg" alt="Traditional pongali cooking" loading="lazy"></div>
+            <div class="ftext"><p class="latin">Pongali</p><h3>పొంగలి</h3><p>New rice, jaggery and milk cook in a clay pot. When it spills over the rim, everybody cheers for an overflowing year.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="muggu">
+      <div class="wrap pad-layout">
+        <div>
+          <p class="eyebrow">Sankranthi muggulu</p><h2>Draw your own muggu</h2><p style="margin-top:10px">Press and drag across the dot grid. Lines will repeat in four directions as you draw.</p>
+          <div class="tools">
+            <button class="swatch active" style="background:#fff6e0" data-color="#fff6e0" aria-label="Rice flour white"></button>
+            <button class="swatch" style="background:#ffb627" data-color="#ffb627" aria-label="Turmeric yellow"></button>
+            <button class="swatch" style="background:#ff5c9e" data-color="#ff5c9e" aria-label="Kumkum pink"></button>
+            <button class="swatch" style="background:#4cc38a" data-color="#4cc38a" aria-label="Leaf green"></button>
+            <button class="btn" id="clearMuggu" type="button" style="margin-left:6px">Clear</button>
+          </div>
+        </div>
+        <svg class="pad" id="pad" viewBox="0 0 480 480" role="img" aria-label="Dot grid for drawing a muggu pattern">
+          <g id="dots"></g><g id="ink"></g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="taste" id="taste">
+      <div class="wrap">
+        <div class="sec-head"><p class="eyebrow">Taste of Godavari</p><h2>What lands on your banana leaf</h2></div>
+        <div class="food">
+          <article><h3>అరిసెలు</h3><b>Arisalu</b><p>Rice flour and jaggery, fried in ghee.</p></article>
+          <article><h3>పూతరేకులు</h3><b>Pootharekulu</b><p>Paper-thin rice sheets folded with ghee and sugar.</p></article>
+          <article><h3>కాకినాడ ఖాజా</h3><b>Kakinada kaja</b><p>Layered pastry filled with crisp sugar syrup.</p></article>
+          <article><h3>చక్కెర పొంగలి</h3><b>Chakkera pongali</b><p>Warm rice pudding with ghee and cardamom.</p></article>
+          <article><h3>బొబ్బట్లు</h3><b>Bobbatlu</b><p>Sweet lentil and jaggery flatbread.</p></article>
+          <article><h3>నాటుకోడి పులుసు</h3><b>Natu kodi pulusu</b><p>Country chicken curry cooked over a wood fire.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan">
+      <div class="wrap">
+        <div class="sec-head"><p class="eyebrow">Plan your trip</p><h2>Build your request</h2><p>This page builds a request for you to copy and send to your tour coordinator.</p></div>
+        <div class="plan-layout">
+          <form class="form" id="planForm" onsubmit="return false">
+            <div><label>Travellers</label><div class="stepper"><button type="button" id="minus">−</button><output id="count">4</output><button type="button" id="plus">+</button></div></div>
+            <div><label for="from">Starting from</label><select id="from"><option>Hyderabad</option><option>Visakhapatnam</option><option>Vijayawada</option><option>Chennai</option><option>Bengaluru</option></select></div>
+            <div><label for="stay">Where to stay</label><select id="stay"><option>Village homestay</option><option>Hotel in Rajamahendravaram</option><option>A mix of both</option></select></div>
+            <fieldset style="border:0;padding:0;margin:0"><legend class="legend">What matters most</legend><div class="chips">
+              <label><input type="checkbox" value="the haridasu walk" checked><span>Haridasu walk</span></label>
+              <label><input type="checkbox" value="gangireddu performance" checked><span>Gangireddulu</span></label>
+              <label><input type="checkbox" value="a muggu workshop" checked><span>Muggu workshop</span></label>
+              <label><input type="checkbox" value="the bhogi bonfire"><span>Bhogi mantalu</span></label>
+              <label><input type="checkbox" value="cooking pongali"><span>Pongali cooking</span></label>
+              <label><input type="checkbox" value="a Konaseema boat ride"><span>Boat ride</span></label>
+            </div></fieldset>
+          </form>
+          <div><label for="message">Your request</label><textarea id="message" readonly></textarea><div style="margin-top:10px"><button class="btn" id="copy" type="button">Copy request</button></div><p class="status" id="status" role="status"></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p class="tel">సంక్రాంతి శుభాకాంక్షలు</p><p>Palletooru Prayanam · Sankranthi Subhakankshalu</p></footer>
+
+  <script>
+    const svgNS="http://www.w3.org/2000/svg";
+    const pad=document.getElementById("pad"),dots=document.getElementById("dots"),ink=document.getElementById("ink");
+    const points=[], center=240, spacing=40, gridSize=11;
+    let color="#fff6e0",down=false,last=null;
+    function svg(name,attrs){const el=document.createElementNS(svgNS,name);for(const [key,value] of Object.entries(attrs))el.setAttribute(key,value);return el}
+    for(let row=0;row<gridSize;row++){
+      for(let col=0;col<gridSize;col++){
+        const x=40+col*spacing,y=40+row*spacing;
+        dots.appendChild(svg("circle",{cx:x,cy:y,r:3.6,fill:"#fff6e0"}));points.push([x,y]);
+      }
+    }
+    function nearest(x,y){
+      let best=null,bestDistance=Infinity;
+      for(const point of points){const distance=Math.hypot(point[0]-x,point[1]-y);if(distance<bestDistance){bestDistance=distance;best=point}}
+      return bestDistance<28?best:null;
+    }
+    function coordinates(event){
+      const rect=pad.getBoundingClientRect();
+      return [(event.clientX-rect.left)*480/rect.width,(event.clientY-rect.top)*480/rect.height];
+    }
+    function addLine(a,b){
+      const dxA=a[0]-center,dyA=a[1]-center,dxB=b[0]-center,dyB=b[1]-center;
+      const variants=[
+        [dxA,dyA,dxB,dyB],[-dxA,dyA,-dxB,dyB],[dxA,-dyA,dxB,-dyB],[-dxA,-dyA,-dxB,-dyB],
+        [dyA,dxA,dyB,dxB],[-dyA,dxA,-dyB,dxB],[dyA,-dxA,dyB,-dxB],[-dyA,-dxA,-dyB,-dxB]
+      ];
+      for(const [ax,ay,bx,by] of variants)ink.appendChild(svg("line",{x1:center+ax,y1:center+ay,x2:center+bx,y2:center+by,stroke:color,"stroke-width":5,"stroke-linecap":"round"}));
+    }
+    pad.addEventListener("pointerdown",event=>{down=true;last=nearest(...coordinates(event));pad.setPointerCapture?.(event.pointerId)});
+    pad.addEventListener("pointermove",event=>{if(!down)return;const point=nearest(...coordinates(event));if(point&&last&&point!==last){addLine(last,point);last=point}else if(point&&!last)last=point});
+    pad.addEventListener("pointerup",()=>{down=false;last=null});
+    pad.addEventListener("pointercancel",()=>{down=false;last=null});
+    document.querySelectorAll(".swatch").forEach(button=>button.addEventListener("click",()=>{
+      document.querySelectorAll(".swatch").forEach(item=>item.classList.remove("active"));button.classList.add("active");color=button.dataset.color;
+    }));
+    document.getElementById("clearMuggu").addEventListener("click",()=>ink.replaceChildren());
+
+    let travellers=4;
+    const count=document.getElementById("count"),message=document.getElementById("message");
+    function buildMessage(){
+      const choices=[...document.querySelectorAll("#planForm input:checked")].map(input=>input.value);
+      message.value=`Hello! I would like to join Palletooru Prayanam, the Godavari Sankranthi festival tour, from Bhogi on 14 January to Mukkanuma on 17 January 2027.\n\nTravellers: ${travellers}\nStarting from: ${document.getElementById("from").value}\nStay: ${document.getElementById("stay").value}\n\nWe are looking forward to ${choices.join(", ") || "the full festival programme"}.\n\nPlease share the day plan, inclusions and cost. Thank you!`;
+    }
+    document.getElementById("plus").addEventListener("click",()=>{if(travellers<20){travellers++;count.textContent=travellers;buildMessage()}});
+    document.getElementById("minus").addEventListener("click",()=>{if(travellers>1){travellers--;count.textContent=travellers;buildMessage()}});
+    document.getElementById("planForm").addEventListener("change",buildMessage);
+    buildMessage();
+    document.getElementById("copy").addEventListener("click",async()=>{
+      try{await navigator.clipboard.writeText(message.value);document.getElementById("status").textContent="Copied. Paste it into WhatsApp or email."}
+      catch(error){message.select();document.getElementById("status").textContent="Text selected. Press Ctrl+C or use Copy."}
+    });
+  </script>
+</body>
+</html>
